@@ -143,31 +143,29 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
 
-          const SizedBox(height: 20),
-
+          // const SizedBox(height: 20),
           // Search Bar
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: Container(
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(30),
-                border: Border.all(color: Colors.white54, width: 1),
-                color: Colors.transparent,
-              ),
-              child: const TextField(
-                style: TextStyle(color: Colors.white),
-                decoration: InputDecoration(
-                  hintText: 'Search...',
-                  hintStyle: TextStyle(color: Colors.white54),
-                  border: InputBorder.none,
-                  contentPadding: EdgeInsets.all(16),
-                  prefixIcon: Icon(Icons.search, color: Colors.white54),
-                ),
-              ),
-            ),
-          ),
-
-          const SizedBox(height: 30),
+          // Padding(
+          //   padding: const EdgeInsets.symmetric(horizontal: 20),
+          //   child: Container(
+          //     decoration: BoxDecoration(
+          //       borderRadius: BorderRadius.circular(30),
+          //       border: Border.all(color: Colors.white54, width: 1),
+          //       color: Colors.transparent,
+          //     ),
+          //     child: const TextField(
+          //       style: TextStyle(color: Colors.white),
+          //       decoration: InputDecoration(
+          //         hintText: 'Search...',
+          //         hintStyle: TextStyle(color: Colors.white54),
+          //         border: InputBorder.none,
+          //         contentPadding: EdgeInsets.all(16),
+          //         prefixIcon: Icon(Icons.search, color: Colors.white54),
+          //       ),
+          //     ),
+          //   ),
+          // ),
+          const SizedBox(height: 20),
 
           // Feature Cards Row
           SizedBox(
