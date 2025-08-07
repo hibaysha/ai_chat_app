@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_gemini/flutter_gemini.dart';
 
 void main() {
-  Gemini.init(apiKey: 'AIzaSyDHXStS7dEzfo4Eq9Pf9pG6kDJ5jrleb1M');
+  Gemini.init(apiKey: '');
   runApp(MyApp());
 }
 
